@@ -1,4 +1,4 @@
-# Hospital Cost Analysis & Patient Case Insights – New York State SPARCS Dataset
+# Hospital Cost Analysis & Patient Case Insights – Linear Regression
 Project Description:
 This project analyzes inpatient hospital discharge data from the New York State SPARCS (Statewide Planning and Research Cooperative System) dataset. The analysis focuses on understanding the relationship between different patient cases, hospital costs, charges, and key factors such as length of stay, severity of illness, and demographics across various counties in New York State.
 Key Objectives:
